@@ -51,7 +51,7 @@ const Nosotros = () => {
         </div>
       </section>
 
-      {/* CONTENIDO PRINCIPAL - MÁS COMERCIAL */}
+      {/* CONTENIDO PRINCIPAL */}
       <section className="py-28 bg-stone-50">
         <div className="max-w-7xl mx-auto px-6">
           
@@ -62,7 +62,7 @@ const Nosotros = () => {
             </div>
           </div>
 
-          {/* Fotos del Guía - Más Premium */}
+          {/* Fotos del Guía */}
           <div className="mb-28">
             <h3 className="text-5xl font-serif text-center mb-6 text-stone-900 tracking-tight">
               {t.nosotros.meetGuide[lang]}
@@ -96,7 +96,7 @@ const Nosotros = () => {
             </div>
           </div>
 
-          {/* Beneficios - Diseño Más Comercial */}
+          {/* Diseño comercial */}
           <div className="mb-28">
             <h3 className="text-4xl font-semibold text-center mb-16 text-stone-900">
               {t.nosotros.benefitsTitle[lang]}
@@ -132,7 +132,7 @@ const Nosotros = () => {
             </div>
           </div>
 
-          {/* CTA FINAL - Muy Comercial */}
+          {/* Muy comercial*/}
           <div className="bg-gradient-to-br from-emerald-900 to-stone-950 text-white rounded-3xl p-20 text-center relative overflow-hidden shadow-2xl">
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,#ffffff15_0%,transparent_60%)]" />
             
